@@ -1,0 +1,94 @@
+{
+  "info": {
+    "name": "Movie Store API (local)",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Get all genres",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/genres",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "genres"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Create genre",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"name\": \"Action\",\n  \"description\": \"Action movies\"\n}"
+        },
+        "url": {
+          "raw": "{{base_url}}/api/genres",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "genres"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Get all movies",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/movies",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "movies"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Create movie (use genre id)",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"title\": \"Inception\",\n  \"director\": \"Christopher Nolan\",\n  \"genre\": \"<replace_with_genre_id>\",\n  \"releaseYear\": 2010,\n  \"rating\": 8.8,\n  \"duration\": 148,\n  \"description\": \"A mind-bending thriller\",\n  \"price\": 9.99\n}"
+        },
+        "url": {
+          "raw": "{{base_url}}/api/movies",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "movies"
+          ]
+        }
+      }
+    }
+  ]
+}
